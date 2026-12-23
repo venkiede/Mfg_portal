@@ -9,7 +9,7 @@ const API_BASE = process.env.REACT_APP_API_BASE || 'http://localhost:8000/api';
 
 const axiosInstance = axios.create({
   baseURL: API_BASE,
-  timeout: 15000,
+  timeout: 60000,
   headers: {
     'Content-Type': 'application/json',
   },
